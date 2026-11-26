@@ -22,7 +22,8 @@
 
 ### 📊 GitHub Stats
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sergbros&show_icons=true&theme=radical&hide_border=true&count_private=true)](https://github.com/sergbros) [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sergbros&layout=compact&theme=radical&hide_border=true&langs_count=6)](https://github.com/sergbros)[![GitHub Streak](https://streak-stats.demolab.com?user=sergbros&theme=radical&hide_border=true)](https://git.io/streak-stats)---
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sergbros&layout=donut&theme=dark&hide_border=true&langs_count=5)](https://github.com/sergbros)
+---
 
 ### 🚀 Учебные проекты
 
