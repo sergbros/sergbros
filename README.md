@@ -1,6 +1,6 @@
 ### Привет 👋 Я Александр
 
-**QA Automation Engineer** | Java · Playwright · API
+**QA Automation Engineer** | Java · Python · Playwright · API
 
 ---
 
@@ -27,8 +27,9 @@
 
 ### 🚀 Учебные проекты
 
-- **[automation-course](https://github.com/sergbros/automation-course)** — Учебный UI-фреймворк автотестов (Java + Playwright + TestNG + Maven). Fluent-стиль, Page Object.
 - **[autotests-api](https://github.com/sergbros/autotests-api)** — API-автотесты на Python. Учебный проект в рамках перехода на Python-стек.
+- **[automation-course](https://github.com/sergbros/automation-course)** — Учебный UI-фреймворк автотестов (Java + Playwright + TestNG + Maven). Fluent-стиль, Page Object.
+- **[ptech0425homeWork](https://github.com/sergbros/ptech0425homeWork)** —Учебный Java-проект по разработке web-приложения
 
 ---
 
