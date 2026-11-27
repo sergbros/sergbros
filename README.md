@@ -16,7 +16,7 @@
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![TeamCity](https://img.shields.io/badge/-TeamCity-000000?style=for-the-badge&logo=teamcity&logoColor=white)
 
-**Дополнительно:** Allure · Kibana/ELK · TestIT · Jira · DBeaver · RabbitMQ · Kafka · Wireshark · ISTQB Advanced TA
+**Дополнительно:** Kibana/ELK · TestIT · Jira · DBeaver · RabbitMQ · Wireshark · ISTQB Advanced TA
 
 ---
 
