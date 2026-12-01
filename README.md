@@ -28,6 +28,7 @@
 ### 🚀 Учебные проекты
 
 - **[autotests-api](https://github.com/sergbros/autotests-api)** — API-автотесты на Python. Учебный проект в рамках перехода на Python-стек.
+- **[autotests-ui](https://github.com/sergbros/autotests-ui)** — UI-автотесты на Python. Учебный проект в рамках перехода на Python-стек.
 - **[automation-course](https://github.com/sergbros/automation-course)** — Учебный UI-фреймворк автотестов (Java + Playwright + TestNG + Maven). Fluent-стиль, Page Object.
 - **[ptech0425homeWork](https://github.com/sergbros/ptech0425homeWork)** —Учебный Java-проект по разработке web-приложения
 
