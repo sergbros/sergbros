@@ -25,6 +25,8 @@
 [![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sergbros&layout=donut&theme=dark&hide_border=true&langs_count=5&v=2)](https://github.com/sergbros)
 Статистика языков в коммитах:
 ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sergbros&theme=solarized_dark)
+Статистика языков в репозиториях:
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sergbros&theme=solarized_dark)
 ---
 
 ### 🚀 Учебные проекты
