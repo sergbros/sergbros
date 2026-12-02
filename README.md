@@ -27,6 +27,8 @@
 ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sergbros&theme=solarized_dark)
 Статистика языков в репозиториях:
 ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sergbros&theme=solarized_dark)
+Статистика профиля:
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sergbros&theme=solarized_dark)
 ---
 
 ### 🚀 Учебные проекты
