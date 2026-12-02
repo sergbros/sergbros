@@ -22,7 +22,7 @@
 
 ### 📊 GitHub Stats
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sergbros&layout=donut&theme=dark&hide_border=true&langs_count=5)](https://github.com/sergbros)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sergbros&layout=donut&theme=dark&hide_border=true&langs_count=5&v=2)](https://github.com/sergbros)
 ---
 
 ### 🚀 Учебные проекты
